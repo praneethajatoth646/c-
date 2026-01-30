@@ -1,0 +1,8 @@
+#include <iostream>
+using namespace std;
+int main() {
+    // Write C++ code here
+    cout << "welcome to c++";
+
+    return 0;
+}
